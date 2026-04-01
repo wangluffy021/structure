@@ -16,3 +16,16 @@ typedef struct TreeNode
 } TreeNode;
 
 TreeNode Sqtree[MaxSize]; // 顺序存储二叉树，数组大小根据需要调整
+
+int toleft(int i)
+{
+    return i * 2;
+}
+int toright(int i)
+{
+    return i * 2 + 1;
+}
+int toparent(int i)
+{
+    return i / 2;
+}
